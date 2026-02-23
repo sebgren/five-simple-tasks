@@ -3,6 +3,11 @@ import java.util.Arrays;
 
 public class AnagramChecker {
 
+    /**
+     * Checks if two words contain the exact same letters.
+     * It is case-insesitive and ignores spaces.
+     * @return Boolean result if strings are anagrams or not
+     */
     public Boolean is_anagram(final String str1, final String str2) {
         //Pre-process strings
         final char[] arr1 = pre_process_string(str1);
